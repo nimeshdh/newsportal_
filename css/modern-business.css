@@ -1,0 +1,31 @@
+
+ 
+ 
+
+body {
+  padding-top: 54px;
+}
+
+@media (min-width: 992px) {
+  body {
+    padding-top: 56px;
+  }
+}
+html,
+body {
+    min-height: 100vh;
+    margin: 0;
+    
+    box-sizing: border-box;
+    font-family: sans-serif; /* Consistent font */
+    font-size: 16px; /* Consistent font size */
+}
+
+/* Ensure consistent layout for main content area */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
